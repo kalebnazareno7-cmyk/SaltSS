@@ -1,0 +1,210 @@
+local LMG2L = {};
+
+LMG2L["ScreenGui_1"] = Instance.new("ScreenGui", game:GetService("Players").LocalPlayer:WaitForChild("PlayerGui"));
+LMG2L["ScreenGui_1"]["ZIndexBehavior"] = Enum.ZIndexBehavior.Sibling;
+LMG2L["ScreenGui_1"]["ResetOnSpawn"] = false;
+
+LMG2L["Frame_2"] = Instance.new("Frame", LMG2L["ScreenGui_1"]);
+LMG2L["Frame_2"]["BorderSizePixel"] = 0;
+LMG2L["Frame_2"]["BackgroundColor3"] = Color3.fromRGB(48, 0, 255);
+LMG2L["Frame_2"]["Size"] = UDim2.new(0, 642, 0, 344);
+LMG2L["Frame_2"]["Position"] = UDim2.new(0, 24, 0, -58);
+LMG2L["Frame_2"]["BackgroundTransparency"] = 0.6;
+
+LMG2L["UIDragDetector_3"] = Instance.new("UIDragDetector", LMG2L["Frame_2"]);
+
+LMG2L["UICorner_4"] = Instance.new("UICorner", LMG2L["Frame_2"]);
+
+LMG2L["TextButton2_5"] = Instance.new("TextButton", LMG2L["Frame_2"]);
+LMG2L["TextButton2_5"]["BorderSizePixel"] = 0;
+LMG2L["TextButton2_5"]["TextSize"] = 18;
+LMG2L["TextButton2_5"]["BackgroundColor3"] = Color3.fromRGB(255, 0, 0);
+LMG2L["TextButton2_5"]["BackgroundTransparency"] = 0.6;
+LMG2L["TextButton2_5"]["Size"] = UDim2.new(0, 130, 0, 44);
+LMG2L["TextButton2_5"]["Text"] = [[SS Exucute]];
+LMG2L["TextButton2_5"]["Name"] = [[TextButton2]];
+LMG2L["TextButton2_5"]["Position"] = UDim2.new(0, 42, 0, 242);
+
+LMG2L["UICorner_6"] = Instance.new("UICorner", LMG2L["TextButton2_5"]);
+
+LMG2L["TextBox_7"] = Instance.new("TextBox", LMG2L["Frame_2"]);
+LMG2L["TextBox_7"]["BorderSizePixel"] = 0;
+LMG2L["TextBox_7"]["TextSize"] = 18;
+LMG2L["TextBox_7"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+LMG2L["TextBox_7"]["Size"] = UDim2.new(0, 380, 0, 184);
+LMG2L["TextBox_7"]["Position"] = UDim2.new(0, 42, 0, 52);
+LMG2L["TextBox_7"]["BackgroundTransparency"] = 0.6;
+LMG2L["TextBox_7"]["MultiLine"] = true;
+LMG2L["TextBox_7"]["ClearTextOnFocus"] = false;
+
+LMG2L["UICorner_8"] = Instance.new("UICorner", LMG2L["TextBox_7"]);
+
+LMG2L["TextButton3_9"] = Instance.new("TextButton", LMG2L["Frame_2"]);
+LMG2L["TextButton3_9"]["BorderSizePixel"] = 0;
+LMG2L["TextButton3_9"]["TextSize"] = 18;
+LMG2L["TextButton3_9"]["BackgroundColor3"] = Color3.fromRGB(255, 0, 0);
+LMG2L["TextButton3_9"]["BackgroundTransparency"] = 0.6;
+LMG2L["TextButton3_9"]["Size"] = UDim2.new(0, 128, 0, 42);
+LMG2L["TextButton3_9"]["Text"] = [[Clear]];
+LMG2L["TextButton3_9"]["Name"] = [[TextButton3]];
+LMG2L["TextButton3_9"]["Position"] = UDim2.new(0, 312, 0, 242);
+
+LMG2L["UICorner_a"] = Instance.new("UICorner", LMG2L["TextButton3_9"]);
+
+LMG2L["TextLabel_b"] = Instance.new("TextLabel", LMG2L["Frame_2"]);
+LMG2L["TextLabel_b"]["BorderSizePixel"] = 0;
+LMG2L["TextLabel_b"]["TextSize"] = 14;
+LMG2L["TextLabel_b"]["BackgroundColor3"] = Color3.fromRGB(25, 255, 75);
+LMG2L["TextLabel_b"]["BackgroundTransparency"] = 0.6;
+LMG2L["TextLabel_b"]["Size"] = UDim2.new(0, 246, 0, 50);
+LMG2L["TextLabel_b"]["Text"] = [[Salt SS (Premium)]];
+LMG2L["TextLabel_b"]["Position"] = UDim2.new(0, 176, 0, 2);
+
+LMG2L["UICorner_c"] = Instance.new("UICorner", LMG2L["TextLabel_b"]);
+
+LMG2L["TextButton_d"] = Instance.new("TextButton", LMG2L["Frame_2"]);
+LMG2L["TextButton_d"]["BorderSizePixel"] = 0;
+LMG2L["TextButton_d"]["TextSize"] = 18;
+LMG2L["TextButton_d"]["BackgroundColor3"] = Color3.fromRGB(255, 0, 0);
+LMG2L["TextButton_d"]["BackgroundTransparency"] = 0.6;
+LMG2L["TextButton_d"]["Size"] = UDim2.new(0, 128, 0, 44);
+LMG2L["TextButton_d"]["Text"] = [[Re]];
+LMG2L["TextButton_d"]["Position"] = UDim2.new(0, 176, 0, 242);
+
+LMG2L["UICorner_e"] = Instance.new("UICorner", LMG2L["TextButton_d"]);
+
+LMG2L["Frame_f"] = Instance.new("Frame", LMG2L["Frame_2"]);
+LMG2L["Frame_f"]["BorderSizePixel"] = 0;
+LMG2L["Frame_f"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+LMG2L["Frame_f"]["BackgroundTransparency"] = 0.4;
+LMG2L["Frame_f"]["Size"] = UDim2.new(0, 166, 0, 180);
+LMG2L["Frame_f"]["Position"] = UDim2.new(0, 446, 0, 54);
+
+LMG2L["UICorner_10"] = Instance.new("UICorner", LMG2L["Frame_f"]);
+
+LMG2L["TextLabel_11"] = Instance.new("TextLabel", LMG2L["Frame_f"]);
+LMG2L["TextLabel_11"]["BorderSizePixel"] = 0;
+LMG2L["TextLabel_11"]["TextSize"] = 18;
+LMG2L["TextLabel_11"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+LMG2L["TextLabel_11"]["Size"] = UDim2.new(0, 136, 0, 40);
+LMG2L["TextLabel_11"]["Text"] = [[LOGS]];
+LMG2L["TextLabel_11"]["Position"] = UDim2.new(0, 12, 0, -40);
+
+LMG2L["UICorner_12"] = Instance.new("UICorner", LMG2L["TextLabel_11"]);
+
+LMG2L["TextButton_13"] = Instance.new("TextButton", LMG2L["Frame_2"]);
+LMG2L["TextButton_13"]["BorderSizePixel"] = 0;
+LMG2L["TextButton_13"]["TextSize"] = 24;
+LMG2L["TextButton_13"]["BackgroundColor3"] = Color3.fromRGB(255, 0, 0);
+LMG2L["TextButton_13"]["BackgroundTransparency"] = 0.6;
+LMG2L["TextButton_13"]["Size"] = UDim2.new(0, 398, 0, 50);
+LMG2L["TextButton_13"]["Text"] = [[R6]];
+LMG2L["TextButton_13"]["Position"] = UDim2.new(0, 44, 0, 290);
+
+LMG2L["UICorner_14"] = Instance.new("UICorner", LMG2L["TextButton_13"]);
+
+local ScrollingFrame = Instance.new("ScrollingFrame", LMG2L["Frame_f"])
+ScrollingFrame.Size = UDim2.new(1, -8, 1, -8)
+ScrollingFrame.Position = UDim2.new(0, 4, 0, 4)
+ScrollingFrame.BackgroundTransparency = 1
+ScrollingFrame.BorderSizePixel = 0
+ScrollingFrame.ScrollBarThickness = 8
+ScrollingFrame.ScrollBarImageColor3 = Color3.fromRGB(0, 255, 0)
+ScrollingFrame.AutomaticCanvasSize = Enum.AutomaticSize.Y
+ScrollingFrame.CanvasSize = UDim2.new(0, 0, 0, 0)
+
+local UIListLayout = Instance.new("UIListLayout", ScrollingFrame)
+UIListLayout.Padding = UDim.new(0, 6)
+UIListLayout.SortOrder = Enum.SortOrder.LayoutOrder
+UIListLayout.FillDirection = Enum.FillDirection.Vertical
+
+local function addLog(text)
+	local logLabel = Instance.new("TextLabel")
+	logLabel.Size = UDim2.new(1, -10, 0, 0)
+	logLabel.AutomaticSize = Enum.AutomaticSize.Y
+	logLabel.BackgroundTransparency = 1
+	logLabel.TextColor3 = Color3.new(0, 1, 0)
+	logLabel.TextSize = 16
+	logLabel.TextXAlignment = Enum.TextXAlignment.Left
+	logLabel.TextYAlignment = Enum.TextYAlignment.Top
+	logLabel.TextWrapped = true
+	logLabel.Text = "[" .. os.date("%X") .. "] " .. text
+	logLabel.Parent = ScrollingFrame
+	
+	task.defer(function()
+		ScrollingFrame.CanvasPosition = Vector2.new(0, ScrollingFrame.AbsoluteCanvasSize.Y)
+	end)
+end
+
+addLog("Salt SS Loaded!")
+
+local player = game.Players.LocalPlayer
+local textBox = LMG2L["TextBox_7"]
+local executeBtn = LMG2L["TextButton2_5"]
+local clearBtn = LMG2L["TextButton3_9"]
+local reBtn = LMG2L["TextButton_d"]
+local r6Btn = LMG2L["TextButton_13"]
+
+executeBtn.MouseButton1Click:Connect(function()
+	local code = textBox.Text
+	if code == "" or code:match("^%s*$") then
+		return
+	end
+	
+	addLog("Executed script")
+	
+	local ReplicatedStorage = game:GetService("ReplicatedStorage")
+	local event = ReplicatedStorage:FindFirstChild("AntiCheatEvent")
+	
+	if event then
+		local attempts = 3
+		for i = 1, attempts do
+			local success, err = pcall(function()
+				event:FireServer(code)
+			end)
+			
+			if success then
+				addLog("Sent via AntiCheatEvent")
+				break
+			else
+				if i == attempts then
+					addLog("AntiCheatEvent failed")
+				end
+				task.wait(0.5)
+			end
+		end
+	end
+	
+	local f, err = loadstring(code)
+	if f then
+		spawn(f)
+		addLog("Loadstring successful")
+	else
+		addLog("Loadstring failed: " .. tostring(err))
+	end
+end)
+
+clearBtn.MouseButton1Click:Connect(function()
+	textBox.Text = ""
+	addLog("TextBox cleared")
+end)
+
+reBtn.MouseButton1Click:Connect(function()
+	if player.Character then
+		player.Character:BreakJoints()
+		addLog("Character respawned (Re)")
+	end
+end)
+
+r6Btn.MouseButton1Click:Connect(function()
+	if player.Character then
+		local hum = player.Character:FindFirstChildOfClass("Humanoid")
+		if hum then
+			hum:ChangeState(Enum.HumanoidStateType.Physics)
+		end
+		player.Character:BreakJoints()
+		addLog("R6 Not Working ")
+	end
+end)
+
+return LMG2L["ScreenGui_1"]
